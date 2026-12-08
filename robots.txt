@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://takhatop-blip.github.io/fikretdakhl/sitemap.xml
